@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SparkOS-Neuro-Symbolic 0.2.5: a bare-metal A-first neuro-symbolic action engine"
+abstract: >-
+  SparkOS is a bare-metal AArch64 assembly substrate for an A-first
+  neuro-symbolic action engine. It has no MMU, scheduler, C runtime, floating
+  point decision path, pretrained weights or external inference runtime. It
+  implements raw affirmation A, IS/ISNT comparisons, gaps and P4 contradictions,
+  C/W groups, M-zone executable methods, R-zone rewards and effects, an I-zone
+  Imagine image, ROI camera attention, learned claim templates, and a vertical
+  relative-angle servo action. Version 0.2.5 adds pure reward-driven relative
+  angle actions and final documentation.
+authors:
+  - family-names: Gu
+    given-names: Wenkun
+    email: 3657523131@qq.com
+    affiliation: Independent Researcher
+repository-code: "https://github.com/YU-MUU/SparkOS-Neuro-Symbolic"
+license: AGPL-3.0-or-later
+type: software
+version: "0.2.5"
+date-released: "2026-12-27"
